@@ -1,3 +1,3 @@
 Welcome to the SEC-480 wiki!
 
-* [[Week 1]]
+* [[Lab 2.2 - File Inclusion Vulnerabilities]]
