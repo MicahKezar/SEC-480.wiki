@@ -19,9 +19,11 @@ To include the rfi.html in the page, all you have to do is add the other URL to 
 
 
 For Deliverable 4, in order for me to execute a single command, I made my rfi.php and then wrote this super simple PHP code:
+
 ![image](https://github.com/MicahKezar/SEC-480/assets/71364527/10b5c5d0-df35-41ce-9349-54500c14ff6d)
 
 The output when going to the website works perfectly.
+
 ![image](https://github.com/MicahKezar/SEC-480/assets/71364527/de3891cd-c24d-4940-b2b4-97ed3265ff89)
 
 
