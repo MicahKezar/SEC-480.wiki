@@ -25,5 +25,7 @@ Transfer that public key to the throwaway account's authorized_keys file. Once t
 
 Once this is all done, restart sshd and pray that it works.
 
+Another Note: If it doesn't work, you might have to edit the sshd_conf and uncomment `#PubkeyAuthentication yes`
+
 ### Deliverable 3
 ![image](https://github.com/MicahKezar/SEC-480/assets/71364527/afc92f1b-e0e6-4060-b098-d120d762138c)
