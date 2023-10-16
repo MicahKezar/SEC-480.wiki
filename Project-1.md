@@ -47,3 +47,12 @@ Now we need to make sure it's running.
 sudo systemctl start apache2.service
 sudo systemctl status apache2.service
 ```
+
+### Install MariaDB
+```
+sudo apt install mariadb-server mariadb-client
+sudo systemctl start mariadb.service
+sudo systemctl status mariadb.service
+sudo mysql_secure_installation
+sudo systemctl mysql restart
+```
