@@ -1,7 +1,6 @@
 # Pandora FMS
-<img src="https://github.com/MicahKezar/SEC-480/assets/71364527/e3ac26f1-2506-476d-a4ee-acef51114e1c" data-canonical-src="https://github.com/MicahKezar/SEC-480/assets/71364527/e3ac26f1-2506-476d-a4ee-acef51114e1c" width="200" height="200" />
+<img src="https://github.com/MicahKezar/SEC-480/assets/71364527/e3ac26f1-2506-476d-a4ee-acef51114e1c" data-canonical-src="https://github.com/MicahKezar/SEC-480/assets/71364527/e3ac26f1-2506-476d-a4ee-acef51114e1c" width="500" height="500" />
 
-![image](https://github.com/MicahKezar/SEC-480/assets/71364527/e3ac26f1-2506-476d-a4ee-acef51114e1c)
 
 
 What is Pandora FMS? Pandora FMS is a network monitoring tool that allows you to see the status and performance across various devices and applications. It supports both Windows and Linux installations. There are various Pros and Cons to using Pandora FMS.
