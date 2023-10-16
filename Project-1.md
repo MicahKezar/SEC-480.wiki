@@ -26,5 +26,13 @@ Pandora FMS is a network monitoring tool that allows you to see the status and p
 In Pandora FMS v7.0NG.742, there is an [Authenticated Remote Code Execution exploit](https://www.exploit-db.com/exploits/50961) that allows authenticated administrators to upload malicious PHP scripts, and execute them via base64 decoding of the file location. This is a pretty massive vulnerability that has exploits crafted for it.
 
 ## Installing Pandora FMS v7.0NG.742
-[Here](https://sourceforge.net/projects/pandora/files/Pandora%20FMS%207.0NG/742_FIX_PERL2020/) is the link to the specific version of Pandora FMS we need. You can select from Debian/Ubuntu, CentOS, SUSE, Windows, or you can Tarball it. 
+[Here](https://sourceforge.net/projects/pandora/files/Pandora%20FMS%207.0NG/742_FIX_PERL2020/) is the link to the specific version of Pandora FMS we need. You can select from Debian/Ubuntu, CentOS, SUSE, Windows, or you can Tarball it. For this project in specific, we will be running Ubuntu 22.04.
+
+Once your file (in this case, .deb) is done installing, we can run these commands:
+```
+sudo dpkg -i pandorafms.agent_unix_7.0NG.742.deb
+sudo apt-get -f install
+sudo dpkg -i pandorafms.agent_unix_7.0NG.742.deb #rerun again
+```
+
 
