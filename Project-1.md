@@ -30,9 +30,20 @@ In Pandora FMS v7.0NG.742, there is an [Authenticated Remote Code Execution expl
 
 Once your file (in this case, .deb) is done installing, we can run these commands:
 ```
-sudo dpkg -i pandorafms.agent_unix_7.0NG.742.deb
 sudo apt-get -f install
-sudo dpkg -i pandorafms.agent_unix_7.0NG.742.deb #rerun again
+sudo dpkg -i pandorafms.agent_unix_7.0NG.742.deb
 ```
 
+Now we need to make sure a few services are installed so Pandora can work properly.
 
+### Install Apache2
+```
+sudo apt-get update
+sudo apt install apache2
+```
+
+Now we need to make sure it's running.
+```
+sudo systemctl start apache2.service
+sudo systemctl status apache2.service
+```
