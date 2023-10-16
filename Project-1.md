@@ -1,5 +1,7 @@
 # Pandora FMS
+<p align="center">
 <img src="https://github.com/MicahKezar/SEC-480/assets/71364527/e3ac26f1-2506-476d-a4ee-acef51114e1c" data-canonical-src="https://github.com/MicahKezar/SEC-480/assets/71364527/e3ac26f1-2506-476d-a4ee-acef51114e1c" width="500" height="500" />
+</p>
 
 
 
