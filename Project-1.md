@@ -24,7 +24,7 @@ Pandora FMS is a network monitoring tool that allows you to see the status and p
 
 # Remote Code Execution
 <p align="center">
-<img src="https://github.com/MicahKezar/SEC-480/assets/71364527/8a89c342-9133-4e1d-922c-18bf404dd276" data-canonical-src="https://github.com/MicahKezar/SEC-480/assets/71364527/8a89c342-9133-4e1d-922c-18bf404dd276" width="500" height="500" />
+<img src="https://github.com/MicahKezar/SEC-480/assets/71364527/8a89c342-9133-4e1d-922c-18bf404dd276" data-canonical-src="https://github.com/MicahKezar/SEC-480/assets/71364527/8a89c342-9133-4e1d-922c-18bf404dd276" />
 </p>
 
 
