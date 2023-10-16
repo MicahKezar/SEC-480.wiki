@@ -56,3 +56,13 @@ sudo systemctl status mariadb.service
 sudo mysql_secure_installation
 sudo systemctl mysql restart
 ```
+Now we need to configure the Database
+
+```
+sudo mysql -u root -p
+USE mysql;
+UPDATE USER SET plugin='mysql_native_password' WHERE User='root';
+FLUSH PRIVILEGES;
+EXIT;
+sudo nano /etc/pandora/pandora_server.conf
+```
