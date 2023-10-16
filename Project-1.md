@@ -23,8 +23,4 @@ Pandora FMS is a network monitoring tool that allows you to see the status and p
 - Small Community surrounding Pandora FMS
 
 # Remote Code Execution
-<p align="center">
-<img src="https://github.com/MicahKezar/SEC-480/assets/71364527/8a89c342-9133-4e1d-922c-18bf404dd276" data-canonical-src="https://github.com/MicahKezar/SEC-480/assets/71364527/8a89c342-9133-4e1d-922c-18bf404dd276" />
-</p>
-
-
+In Pandora FMS v7.0NG.742, there is an [Authenticated Remote Code Execution exploit](https://www.exploit-db.com/exploits/50961).
