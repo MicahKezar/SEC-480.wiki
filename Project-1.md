@@ -78,4 +78,4 @@ Installing and setting up the database of the most recent version of MySQL creat
 
 By now, I've spent about 10-12 hours on this project. My last resort was to install the version of MariaDB that came out roughly when the exploited version of PandoraFMS Came out, back when it was still supported. However, MariaDB-10.1.44 is a .tar.gz file. I had no idea how hard it was to install a service from a tarball. I ended up bricking my VM and had to restart. 
 
-[Video Proof](https://drive.google.com/file/d/1rtR9QwaKzjQYrwV9Q4gl2t4NJiNIN_eP/view?usp=sharing)(At this point, I'm about 12-14 hours deep.)
+[Video Proof](https://drive.google.com/file/d/1rtR9QwaKzjQYrwV9Q4gl2t4NJiNIN_eP/view?usp=sharing) (At this point, I'm about 12-14 hours deep.)
