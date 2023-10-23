@@ -48,7 +48,7 @@ sudo systemctl start apache2.service
 sudo systemctl status apache2.service
 ```
 
-### Install MariaDB
+### Install MariaDB (No Longer Supported. See Below)
 ```
 sudo apt install mariadb-server mariadb-client
 sudo systemctl start mariadb.service
@@ -66,3 +66,15 @@ FLUSH PRIVILEGES;
 EXIT;
 sudo nano /etc/pandora/pandora_server.conf
 ```
+
+### MariaDB / MySQL (Cont.)
+As of now, Pandora FMS no longer supports MariaDB. Instead, It now only supports MySQL Native. This explains why my installation for Pandora Console just BARELY failed.
+<img width="388" alt="image" src="https://github.com/MicahKezar/SEC-480/assets/71364527/dc5e3924-4b8b-4249-88ea-8822b914cff4">
+
+Installing and setting up the database of the most recent version of MySQL creates even MORE database conflicts within the Pandora Console Installation.
+<img width="617" alt="image" src="https://github.com/MicahKezar/SEC-480/assets/71364527/feec7493-bad2-4a7c-a80f-a033e9eab300">
+
+By now, I've spent about 10-12 hours on this project. My last resort was to install the version of MariaDB that came out roughly when the exploited version of PandoraFMS Came out, back when it was still supported. However, MariaDB-10.1.44 is a .tar.gz file. I had no idea how hard it was to install a service from a tarball. I ended up bricking my VM and had to restart.
+
+https://github.com/MicahKezar/SEC-480/assets/71364527/a2930d54-bdb8-4ce3-a0ed-ce12138d6a85
+(At this point, I'm about 12-14 hours deep.)
