@@ -67,6 +67,31 @@ EXIT;
 sudo nano /etc/pandora/pandora_server.conf
 ```
 
+### Setting Up Database
+Now we can log in to mysql with ```mysql -u root -p```
+From here, we can do:
+```
+USE mysql; 
+UPDATE user SET plugin='mysql_native_password' WHERE User='root';
+FLUSH PRIVILEGES;
+EXIT;
+```
+
+### Installing PHP 7.2-FPM + Modules
+```
+sudo apt-get install software-properties-common
+sudo add-apt-repository ppa:ondrej/php
+sudo apt update
+sudo nano /etc/php/7.2/apache2/php.ini
+sudo apt install php7.2 php7.2-common php7.2-gmp php7.2-curl php7.2-mbstring php7.2-xmlrpc php7.2-mysql php7.2-gd php7.2-bcmath php7.2-xml php7.2-cli php7.2-zip _**php-php-gettext**_ php-pear php7.2-zip php7.2-sqlite3 php7.2-snmp php-db graphviz php7.2-curl php7.2-ldap dbconfig-common
+```
+[php-php-gettext](http://ports.ubuntu.com/pool/universe/p/php-gettext/php-php-gettext_1.0.12-5_all.deb) is highlighted in the command above because it cannot be installed with apt. It is a needed service, so we have to download the .deb manually. This has to be `wget`ted, and `dpkg`ed.
+
+php-php-gettext may also require [php-gettext](http.us.debian.org/debian/pool/main/p/php-gettext/php-gettext_1.0.12-0.1_all.deb).
+
+
+
+
 ### MariaDB / MySQL (Cont.)
 As of now, Pandora FMS no longer supports MariaDB. Instead, It now only supports MySQL Native. This explains why my installation for Pandora Console just BARELY failed.
 
