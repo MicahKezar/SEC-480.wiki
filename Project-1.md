@@ -22,7 +22,7 @@ Pandora FMS is a network monitoring tool that allows you to see the status and p
 - No Third Party Integration
 - Small Community surrounding Pandora FMS
 
-# Remote Code Execution
+## Remote Code Execution
 In Pandora FMS v7.0NG.742, there is an [Authenticated Remote Code Execution exploit](https://www.exploit-db.com/exploits/50961) that allows authenticated administrators to upload malicious PHP scripts, and execute them via base64 decoding of the file location. This is a pretty massive vulnerability that has exploits crafted for it.
 
 ## Installing Pandora FMS v7.0NG.742
@@ -104,3 +104,15 @@ Installing and setting up the database of the most recent version of MySQL creat
 By now, I've spent about 10-12 hours on this project. My last resort was to install the version of MariaDB that came out roughly when the exploited version of PandoraFMS Came out, back when it was still supported. However, MariaDB-10.1.44 is a .tar.gz file. I had no idea how hard it was to install a service from a tarball. I ended up bricking my VM and had to restart. 
 
 [Video Proof](https://drive.google.com/file/d/1rtR9QwaKzjQYrwV9Q4gl2t4NJiNIN_eP/view?usp=sharing) (At this point, I'm about 12-14 hours deep.)
+
+# Minecraft Log4J
+Log4J is an open-source logging software specifically developed for applications created with the Java framework. In this case, Minecraft is an application created with Java. 
+
+### Pros
+* Well-written logs offers quick debugging, easy maintenance, and structured storage of an application's runtime information.
+
+### Cons
+* It can slow down an application. If too verbose, it can cause scrolling blindness.
+
+## Exploit 
+The game’s chat was being logged using Log4j and, if users entered malicious code into the chat, it led to remote code execution (RCE). 
