@@ -132,8 +132,8 @@ The game’s chat was being logged using Log4j and, if users entered malicious c
 2. Download and install jdk-8u181 on both the attacker and server host
   
         tar -xf jdk-8u181-linux-x64.tar.gz
-        sudo update-alternatives --install "/usr/bin/java" "java"                                         "/usr/lib/jvm/jdk1.8.0_181/bin/java" 1
-        sudo update-alternatives --install "/usr/bin/javac" "javac"         "/usr/lib/jvm/jdk1.8.0_181/bin/javac" 1
+        sudo update-alternatives --install "/usr/bin/java" "java" "/usr/lib/jvm/jdk1.8.0_181/bin/java" 1
+        sudo update-alternatives --install "/usr/bin/javac" "javac" "/usr/lib/jvm/jdk1.8.0_181/bin/javac" 1
         sudo update-alternatives --install "/usr/bin/javaws" "javaws" "/usr/lib/jvm/jdk1.8.0_181/bin/javaws" 1
         sudo update-alternatives --config java
         sudo update-alternatives --config javac
