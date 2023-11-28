@@ -116,3 +116,29 @@ Log4J is an open-source logging software specifically developed for applications
 
 ## Exploit 
 The game’s chat was being logged using Log4j and, if users entered malicious code into the chat, it led to remote code execution (RCE). 
+
+![image](https://github.com/MicahKezar/SEC-480/assets/70959569/bb613685-bc98-4d5b-ac51-54a25acbaa98)
+
+![image](https://github.com/MicahKezar/SEC-480/assets/70959569/5bfdcd8e-3c3a-4443-adfc-88bc2f09bf91)
+
+![image](https://github.com/MicahKezar/SEC-480/assets/70959569/5384e011-9bcd-416c-bb62-a6149a2ae56f)
+
+![image](https://github.com/MicahKezar/SEC-480/assets/70959569/8c7ff0f5-21d2-4440-b02f-1a018d2e8ea0)
+
+![image](https://github.com/MicahKezar/SEC-480/assets/70959569/18eb5780-425d-40bd-b270-b3b1e168f5b2)
+
+### Installation
+1. Download and install Vanilla Minecraft server versions 1.8.8
+2. Download and install jdk-8u181 on both the attacker and server host
+  
+        tar -xf jdk-8u181-linux-x64.tar.gz
+        sudo update-alternatives --install "/usr/bin/java" "java"                                         "/usr/lib/jvm/jdk1.8.0_181/bin/java" 1
+        sudo update-alternatives --install "/usr/bin/javac" "javac"         "/usr/lib/jvm/jdk1.8.0_181/bin/javac" 1
+        sudo update-alternatives --install "/usr/bin/javaws" "javaws" "/usr/lib/jvm/jdk1.8.0_181/bin/javaws" 1
+        sudo update-alternatives --config java
+        sudo update-alternatives --config javac
+        sudo update-alternatives --config javaws
+
+3. On attacker Download Log4j exploit payload
+      
+       git clone https://github.com/mbechler/marshalsec.git
