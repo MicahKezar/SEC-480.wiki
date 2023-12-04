@@ -156,3 +156,6 @@ Above is the result of a successful exploitation of Log4jRCE.
 3. On attacker Download Log4j exploit payload
       
        git clone https://github.com/mbechler/marshalsec.git
+
+# Video 
+https://drive.google.com/file/d/1ic3KhVA0gCQNzf2EhYqojsXy2vlhxpj7/view?usp=sharing
