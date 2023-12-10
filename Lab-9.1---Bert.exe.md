@@ -69,5 +69,17 @@ Now we can see the changes made in Immunity Debugger.
 
 ![image](https://github.com/MicahKezar/SEC-480/assets/71364527/3c7211b2-d675-401c-aa72-83dda9d41ec5)
 
+## Metasploit Fuzzer
+Now we can do our msfvenom shell_reverse_tcp command to get our shellcode to put in our fuzzer6.
 
+![image](https://github.com/MicahKezar/SEC-480/assets/71364527/30eb2024-e195-431c-849e-3fa9e12e231b)
 
+Now our Fuzzer should look something like this:
+
+![image](https://github.com/MicahKezar/SEC-480/assets/71364527/7bd1b7a9-69c0-4254-bf73-7ec8f83e1396)
+
+When we run our new fuzzer and have a listener on our new port (7777), we should have a reverse shell connection.
+
+![image](https://github.com/MicahKezar/SEC-480/assets/71364527/ed23a822-33c1-4a06-a935-ad648d6c4eb1)
+
+Voila!
