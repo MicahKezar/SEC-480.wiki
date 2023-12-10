@@ -62,9 +62,11 @@ Now we can plug this offset and our EIP into the badchars fuzzer we have.
 ![image](https://github.com/MicahKezar/SEC-480/assets/71364527/1df905e2-440b-4cd5-b01a-c54adf716966)
 
 Now we run it:
+
 ![image](https://github.com/MicahKezar/SEC-480/assets/71364527/f147ead9-3b0b-4efb-8959-82026c435fd9)
 
 Now we can see the changes made in Immunity Debugger.
+
 ![image](https://github.com/MicahKezar/SEC-480/assets/71364527/3c7211b2-d675-401c-aa72-83dda9d41ec5)
 
 
