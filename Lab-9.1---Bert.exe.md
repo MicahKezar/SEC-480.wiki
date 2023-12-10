@@ -1,3 +1,16 @@
 * Determine the tcp port that Bert is listening on
 * Fuzz the Bert Service
 * Develop a Bert Remote Buffer Overflow Exploit
+
+# Step 1: Determining the Listening Port
+Once you run Bert.exe inside of Immunity Debugger, we can now find the TCP port. To do this, find the PID of bert.exe. Go to Task Manager, Details, and go to bert.exe.
+
+![image](https://github.com/MicahKezar/SEC-480/assets/71364527/f910b227-21f6-449b-8ad9-d28da85fc7d4)
+
+In my case, the PID is 6100. Now we can find the matching PID in the Active Connections tab of netstat.
+
+run `netstat -aon` in powershell.
+
+![image](https://github.com/MicahKezar/SEC-480/assets/71364527/e6bad299-0308-4c65-adb1-d9092b9240fe)
+
+As we can see, PID 6100 is running on 0.0.0.0:8777. This is the port we will be targetting on Kali.
