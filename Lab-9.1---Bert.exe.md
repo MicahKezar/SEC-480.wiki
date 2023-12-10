@@ -24,3 +24,13 @@ We can run a simple test and do `nc -nv x.x.x.x 8777`. This verifies we can conn
 After this, we can start Fuzzing.
 
 # Step 2: Fuzzing
+We can now change around our fuzzing script from the previous lab to target Bert.
+
+![image](https://github.com/MicahKezar/SEC-480/assets/71364527/70857339-a7b9-4121-b654-484c0a7b3256)
+
+Now we can try running our Fuzzer:
+
+![image](https://github.com/MicahKezar/SEC-480/assets/71364527/7ac3acb8-4139-46f9-9c80-41ff137950d9)
+
+And as we can see, there are a bunch of A's showing up in the Immunity Debugger.
+![image](https://github.com/MicahKezar/SEC-480/assets/71364527/502e5df0-1dd0-4ec0-b765-300b03398448)
