@@ -57,6 +57,7 @@ Now we can see our EIP of 67433167. Make note of this. We can now create a patte
 
 ![image](https://github.com/MicahKezar/SEC-480/assets/71364527/bc57e1a8-0f7a-4856-8f57-addb12323315)
 
+## BadChars Fuzzing Script
 Now we can plug this offset and our EIP into the badchars fuzzer we have. 
 
 ![image](https://github.com/MicahKezar/SEC-480/assets/71364527/1df905e2-440b-4cd5-b01a-c54adf716966)
