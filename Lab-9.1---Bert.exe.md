@@ -53,4 +53,8 @@ Lastly, let's run our Fuzzer and see the results in the Debugger.
 
 ![image](https://github.com/MicahKezar/SEC-480/assets/71364527/283cd247-9d99-450f-9c56-91ffb74587cb)
 
-Now we can see our EIP of 67433167. Make note of this.
+Now we can see our EIP of 67433167. Make note of this. We can now create a pattern offset with msf using this command: `msf-pattern_offset -l 5900 -q 67433167'.
+
+![image](https://github.com/MicahKezar/SEC-480/assets/71364527/bc57e1a8-0f7a-4856-8f57-addb12323315)
+
+
