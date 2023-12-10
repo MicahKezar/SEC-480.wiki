@@ -11,6 +11,6 @@ In my case, the PID is 6100. Now we can find the matching PID in the Active Conn
 
 run `netstat -aon` in powershell.
 
-![image](https://github.com/MicahKezar/SEC-480/assets/71364527/e6bad299-0308-4c65-adb1-d9092b9240fe)
+![image](https://github.com/MicahKezar/SEC-480/assets/71364527/edaee92d-2877-42a9-81b3-0272558da927)
 
 As we can see, PID 6100 is running on 0.0.0.0:8777. This is the port we will be targetting on Kali.
