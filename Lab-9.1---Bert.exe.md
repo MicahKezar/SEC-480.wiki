@@ -24,7 +24,8 @@ We can run a simple test and do `nc -nv x.x.x.x 8777`. This verifies we can conn
 After this, we can start Fuzzing.
 
 # Step 2: Fuzzing
-We can now change around our fuzzing script from the previous lab to target Bert.
+## First Fuzzing Script
+We can now change around our first fuzzing script from the previous lab to target Bert.
 
 ![image](https://github.com/MicahKezar/SEC-480/assets/71364527/70857339-a7b9-4121-b654-484c0a7b3256)
 
@@ -34,3 +35,22 @@ Now we can try running our Fuzzer:
 
 And as we can see, there are a bunch of A's showing up in the Immunity Debugger.
 ![image](https://github.com/MicahKezar/SEC-480/assets/71364527/502e5df0-1dd0-4ec0-b765-300b03398448)
+
+Now we can try our second fuzzing script. 
+
+## Second Fuzzing Script
+First things first, let's generate a pattern with msf. `msf-pattern_create -l 5900`. This generates a pattern like this:
+
+![image](https://github.com/MicahKezar/SEC-480/assets/71364527/dc6abf46-77db-41f4-86c3-b92607de1854)
+
+Now we can throw this into our second fuzzing script.
+
+![image](https://github.com/MicahKezar/SEC-480/assets/71364527/f7c8f43b-321c-4a0a-9277-0c0792da90c9)
+
+Lastly, let's run our Fuzzer and see the results in the Debugger.
+
+![image](https://github.com/MicahKezar/SEC-480/assets/71364527/54d14223-d51a-4e79-82ea-08361516fb24)
+
+![image](https://github.com/MicahKezar/SEC-480/assets/71364527/283cd247-9d99-450f-9c56-91ffb74587cb)
+
+Now we can see our EIP of 67433167. Make note of this.
